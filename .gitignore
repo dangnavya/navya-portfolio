@@ -2,6 +2,7 @@
 preview-*.html
 previews.html
 *.xlsx
+*.md
 assets/Draggable.min.js
 assets/fonts/chango.woff2
 assets/fonts/instrument.woff2

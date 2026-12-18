@@ -9,6 +9,13 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23ffd1e3'/%3E%3Cpath d='M9 24V8h5l5 9V8h4v16h-5l-5-9v9z' fill='%2333275f'/%3E%3C/svg%3E">
 <meta property="og:title" content="Navya Dang, content creator">
 <meta property="og:description" content="Reels, UGC and social media. See the work, the brands and the story.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dangnavya.in/">
+<meta property="og:image" content="https://dangnavya.in/content/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dangnavya.in/">
 <meta name="claude:search" content="Portfolio and media kit of content creator Navya Dang. A phone swipes through her reels as you scroll, followed by brands, services for collabs, UGC and social media, and her story told backwards from today to childhood.">
 <style>
 @font-face{font-family:Anybody;src:url(assets/fonts/anybody.woff2);font-weight:100 900;font-stretch:50% 150%;font-display:swap}
@@ -54,7 +61,7 @@ a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:4px;b
 .track{position:absolute;left:0;top:0;height:100%;width:600vw;display:flex;flex-direction:row-reverse}
 .pan{width:100vw;height:100%;padding:11svh clamp(20px,8vw,150px) 16svh;display:grid;grid-template-columns:1fr auto;gap:6vw;align-items:center}
 .pan h3{font:400 clamp(46px,8.4vw,150px)/.95 Gloock,serif;letter-spacing:-.02em;margin-bottom:24px}.pan p{font-size:clamp(17px,1.6vw,23px);line-height:1.45;max-width:27em}
-.snap{height:min(62svh,560px);aspect-ratio:4/5;border:12px solid #fff;border-radius:6px;box-shadow:0 30px 50px -24px #33275f88;overflow:hidden;position:relative;background:#fff}.snap .art{height:100%}.snap img{width:100%;height:100%;object-fit:cover;display:block}
+.snap{height:min(62svh,560px);aspect-ratio:4/5;border:12px solid #fff;border-radius:6px;box-shadow:0 30px 50px -24px #33275f88;overflow:hidden;position:relative;background:#fff}.snap .art{height:100%}.clip{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.snap img{width:100%;height:100%;object-fit:cover;display:block}
 .snap small{position:absolute;left:12px;bottom:12px;background:#fff;padding:5px 10px;border-radius:4px;font-size:13px;font-weight:700}
 .cam{border:0;border-radius:34px;box-shadow:0 0 0 16px var(--ink),0 40px 60px -10px #33275f99}.cam::before{content:'';position:absolute;inset:20px;z-index:2;background:linear-gradient(#fff,#fff) 0 0/34px 4px,linear-gradient(#fff,#fff) 0 0/4px 34px,linear-gradient(#fff,#fff) 100% 0/34px 4px,linear-gradient(#fff,#fff) 100% 0/4px 34px,linear-gradient(#fff,#fff) 0 100%/34px 4px,linear-gradient(#fff,#fff) 0 100%/4px 34px,linear-gradient(#fff,#fff) 100% 100%/34px 4px,linear-gradient(#fff,#fff) 100% 100%/4px 34px;background-repeat:no-repeat}
 .cam small{left:34px;bottom:34px}.cam em{position:absolute;z-index:3;left:38px;top:36px;font-style:normal;font-weight:700;font-size:15px;color:var(--ink)}.cam em::before{content:'';display:inline-block;width:11px;height:11px;border-radius:50%;background:#e8415a;margin-right:7px}
@@ -115,12 +122,14 @@ a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:4px;b
 </main>
 <script>
 /* Edit your reels here */
+// To add a video: put the file in the content folder, then write video: 'content/lifestyle.mp4'.
+// Leave video: '' to keep the illustration. The same works for video and img in STORY below.
 const REELS = [
-  { art: 'shades', word: 'Lifestyle', caption: '', note: 'Mini vlogs from Manali, Skyjumper and a rage room.', bg: '#ffd8c4', c: ['#ffc2a6', '#a99bf0', '#fff1bd'] },
-  { art: 'flower', word: 'Growth', caption: '', note: 'Thirty days out of my comfort zone.', bg: '#cdf1df', c: ['#a6e0c4', '#ff9fc3', '#ecfbf3'] },
-  { art: 'bag', word: 'Fashion', caption: '', note: 'Zouk bags, Estalio jewellery and everyday specs.', bg: '#fff1bd', c: ['#ffe494', '#a99bf0', '#fff8dc'] },
-  { art: 'lipstick', word: 'Beauty', caption: '', note: 'Skincare and hair colour, from Moody to Fixderma.', bg: '#ffd1e3', c: ['#ffe3ee', '#ef6f93', '#ffb3cf'] },
-  { art: 'plate', word: 'Food', caption: '', note: 'Overnight oats, pad thai noodles and breakfast struggles.', bg: '#cfe2ff', c: ['#ffffff', '#f5866f', '#a9c8ff'] }
+  { art: 'shades', word: 'Lifestyle', video: '', caption: '', note: 'Mini vlogs from Manali, Skyjumper and a rage room.', bg: '#ffd8c4', c: ['#ffc2a6', '#a99bf0', '#fff1bd'] },
+  { art: 'flower', word: 'Growth', video: '', caption: '', note: 'Thirty days out of my comfort zone.', bg: '#cdf1df', c: ['#a6e0c4', '#ff9fc3', '#ecfbf3'] },
+  { art: 'bag', word: 'Fashion', video: '', caption: '', note: 'Zouk bags, Estalio jewellery and everyday specs.', bg: '#fff1bd', c: ['#ffe494', '#a99bf0', '#fff8dc'] },
+  { art: 'lipstick', word: 'Beauty', video: '', caption: '', note: 'Skincare and hair colour, from Moody to Fixderma.', bg: '#ffd1e3', c: ['#ffe3ee', '#ef6f93', '#ffb3cf'] },
+  { art: 'plate', word: 'Food', video: '', caption: '', note: 'Overnight oats, pad thai noodles and breakfast struggles.', bg: '#cfe2ff', c: ['#ffffff', '#f5866f', '#a9c8ff'] }
 ];
 /* One list per moving row */
 const BRANDS = [
@@ -137,22 +146,28 @@ const FOR = {
 /* My story, newest first */
 const STORY = [
   { t: 'Now', tag: 'Now', p: '30+ brands in travel, food, beauty, fashion and tech, and one reel with 15 million views. Also a 30-day challenge to get out of my comfort zone, because I still like being a beginner.', img: 'content/navya-hero.jpg', bg: '#cfe2ff' },
-  { t: 'Behind the scenes', tag: 'Freelance', p: 'Before my own page came other people’s. I wrote their scripts and posted their videos, and learned what works when it isn’t about you.', art: ['script', '#dcd0ff', '#ff9fc3', '#fff1bd'], bg: '#dcd0ff' },
-  { t: 'College', tag: 'College', p: 'A psychology degree by day. Social media head for my college societies the rest of the time.', art: ['degree', '#cdf1df', '#ef6f93', '#ffd98a'], bg: '#cdf1df' },
-  { t: 'From zero', tag: 'The Study Anchor', p: 'Four years with The Study Anchor. I built Law The Study Anchor from scratch on Instagram and YouTube, and those channels brought in leads and students.', art: ['channel', '#fff1bd', '#ef6f93', '#a99bf0'], bg: '#fff1bd' },
-  { t: 'Seventeen', tag: '17', p: 'Barely 17 or 18, and already working in social media.', art: ['tripod', '#ffd1e3', '#a99bf0', '#fff'], bg: '#ffd1e3' },
-  { t: 'Age four', tag: 'Age 4', p: 'Long before reels, there was a little girl at home with a camera, telling her dad to film her. I still have the vlogs.', art: ['kid', '#ffe9a3', '#ff9fc3', '#ffc2a6'], cam: 1, bg: '#ffd8c4' }
+  { t: 'Behind the scenes', video: '', img: '', tag: 'Freelance', p: 'Before my own page came other people’s. I wrote their scripts and posted their videos, and learned what works when it isn’t about you.', art: ['script', '#dcd0ff', '#ff9fc3', '#fff1bd'], bg: '#dcd0ff' },
+  { t: 'College', video: '', img: '', tag: 'College', p: 'A psychology degree by day. Social media head for my college societies the rest of the time.', art: ['degree', '#cdf1df', '#ef6f93', '#ffd98a'], bg: '#cdf1df' },
+  { t: 'From zero', video: '', img: '', tag: 'The Study Anchor', p: 'Four years with The Study Anchor. I built Law The Study Anchor from scratch on Instagram and YouTube, and those channels brought in leads and students.', art: ['channel', '#fff1bd', '#ef6f93', '#a99bf0'], bg: '#fff1bd' },
+  { t: 'Seventeen', video: '', img: '', tag: '17', p: 'Barely 17 or 18, and already working in social media.', art: ['tripod', '#ffd1e3', '#a99bf0', '#fff'], bg: '#ffd1e3' },
+  { t: 'Age four', video: '', img: '', tag: 'Age 4', p: 'Long before reels, there was a little girl at home with a camera, telling her dad to film her. I still have the vlogs.', art: ['kid', '#ffe9a3', '#ff9fc3', '#ffc2a6'], cam: 1, bg: '#ffd8c4' }
 ];
+// A photo or video sits over the illustration, which shows again if the file is missing.
+const media = x => x.video ? `<video class="clip" src="${x.video}" muted loop playsinline preload="metadata"></video>` : x.img ? `<img class="clip" src="${x.img}" alt="${x.t || x.word}">` : '';
 const ink = '#33275f', $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
 $('#reels').innerHTML = `<div class="reel"><img src="content/navya-hero.jpg" alt="Navya holding flowers on a sunny street"></div>` +
-  REELS.map(r => `<div class="reel"><div class="art" data-art="${r.art}" style="--a:${r.c[0]};--b:${r.c[1]};--c:${r.c[2]};--d:${ink}"></div>${r.caption ? `<p>${r.caption}</p>` : ''}</div>`).join('') + '<div class="reel" style="background:var(--lilac)"></div>';
+  REELS.map(r => `<div class="reel"><div class="art" data-art="${r.art}" style="--a:${r.c[0]};--b:${r.c[1]};--c:${r.c[2]};--d:${ink}"></div>${media(r)}${r.caption ? `<p>${r.caption}</p>` : ''}</div>`).join('') + '<div class="reel" style="background:var(--lilac)"></div>';
 $('#bars').innerHTML = REELS.map(() => '<i><b></b></i>').join('');
 $('#cats').innerHTML = REELS.map(r => `<div class="cat big" aria-hidden="true">${r.word}</div><p class="note">${r.note}</p>`).join('');
 $$('.mq').forEach((m, i) => m.innerHTML = [...BRANDS[i], ...BRANDS[i]].map(b => `<span>${b}</span>`).join(''));
 const who = FOR[location.hash.slice(1)] ? location.hash.slice(1) : 'collabs', mail = s => `mailto:workwithnavya@gmail.com?subject=${encodeURIComponent(s)}`;
 $('.i1').textContent = FOR[who].intro;
 $('#rows').innerHTML = Object.keys(FOR).sort((a, b) => (b === who) - (a === who)).map(k => FOR[k]).map(f => `<div class="row"><h3 class="big">${f.word}</h3><div><p>${f.p}</p><ul>${f.li.map(l => `<li>${l}</li>`).join('')}</ul><a href="${mail(f.ask.replace('Ask about', 'Enquiry:'))}">${f.ask}</a></div></div>`).join('');
-$('.track').innerHTML = STORY.map(s => `<article class="pan"><div><h3>${s.t}</h3><p>${s.p}</p></div><div class="snap${s.cam ? ' cam' : ''}">${s.cam ? '<em>Rec</em>' : ''}${s.img ? `<img src="${s.img}" alt="Navya today">` : `<div class="art" data-art="${s.art[0]}" style="--a:${s.art[1]};--b:${s.art[2]};--c:${s.art[3]};--d:${ink}"></div>`}</div></article>`).join('');
+$('.track').innerHTML = STORY.map(s => `<article class="pan"><div><h3>${s.t}</h3><p>${s.p}</p></div><div class="snap${s.cam ? ' cam' : ''}">${s.cam ? '<em>Rec</em>' : ''}${s.art ? `<div class="art" data-art="${s.art[0]}" style="--a:${s.art[1]};--b:${s.art[2]};--c:${s.art[3]};--d:${ink}"></div>` : ''}${media(s)}</div></article>`).join('');
+$$('.clip').forEach(c => c.onerror = () => c.remove());
+/* Videos play only while they are on screen */
+const eye = new IntersectionObserver(es => es.forEach(({ target: v, isIntersecting: on }) => on ? v.play().catch(() => {}) : v.pause()), { threshold: .4 });
+$$('video.clip').forEach(v => matchMedia('(prefers-reduced-motion: reduce)').matches ? v.controls = true : eye.observe(v));
 $('.heart').onclick = e => { const b = e.currentTarget; b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); };
 </script>
 <script src="assets/gsap.min.js"></script><script src="assets/ScrollTrigger.min.js"></script><script src="assets/lenis.min.js"></script>
