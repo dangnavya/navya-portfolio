@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Navya Dang is a content creator, scriptwriter and psychology graduate. See her reels, brands and story, and ask for her rate card.">
+<link rel="preload" as="image" href="content/navya-cutout.webp">
+<title>Navya Dang, content creator</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23ffd1e3'/%3E%3Cpath d='M9 24V8h5l5 9V8h4v16h-5l-5-9v9z' fill='%2333275f'/%3E%3C/svg%3E">
+<meta property="og:title" content="Navya Dang, content creator">
+<meta property="og:description" content="Reels, UGC and social media. See the work, the brands and the story.">
+<meta name="claude:search" content="Portfolio and media kit of content creator Navya Dang. A phone swipes through her reels as you scroll, followed by brands, services for collabs, UGC and social media, and her story told backwards from today to childhood.">
+<style>
+@font-face{font-family:Anybody;src:url(assets/fonts/anybody.woff2);font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:Gloock;src:url(assets/fonts/gloock.woff2);font-display:swap}
+@font-face{font-family:Hanken;src:url(assets/fonts/hanken.woff2);font-weight:100 900;font-display:swap}
+:root{--ink:#33275f;--pink:#ffd1e3;--butter:#fff1bd;--sky:#cfe2ff;--peach:#ffd8c4;--mint:#cdf1df;--lilac:#dcd0ff;--ph:min(72svh,620px)}
+*{box-sizing:border-box;margin:0}
+body{font:500 17px/1.5 Hanken,system-ui,sans-serif;color:var(--ink);background:var(--pink);overflow-x:clip}
+a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:6px}
+.art svg,.reel img{width:100%;height:100%;display:block;object-fit:cover}
+.big{font-family:Anybody,Impact,sans-serif;font-weight:900;line-height:.8;letter-spacing:-.02em;--wd:150;font-variation-settings:"wdth" var(--wd)}
+.top{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;padding:20px clamp(16px,3vw,40px);font-weight:700}
+.top a{text-decoration:none;padding:6px 0}.top div{display:flex;gap:clamp(14px,2vw,30px)}.top a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+
+#stage{position:relative;height:100svh;overflow:hidden;background:var(--pink)}
+.cover{position:absolute;inset:0;z-index:20;pointer-events:none}.scene{position:absolute;inset:0;background:var(--pink);overflow:hidden}
+.n1{position:absolute;left:0;right:0;top:12svh;text-align:center;font-size:19vw;white-space:nowrap}
+.girl{position:absolute;left:50%;bottom:0;height:87svh;aspect-ratio:1090/1530;translate:-50% 0}.girl img{width:100%;height:100%;display:block}
+.n2{position:absolute;right:2.5vw;bottom:12svh;font-size:11.5vw}
+.lines{position:absolute;left:clamp(16px,3vw,40px);bottom:11svh;width:min(300px,23vw);font-weight:600;line-height:1.3}.i1{font-size:clamp(19px,1.8vw,27px)}.i2{margin-top:10px}
+.phone{position:absolute;left:50%;top:50%;height:var(--ph);aspect-ratio:9/18.6;margin:calc(var(--ph)/-2) 0 0 calc(var(--ph)*-.242);border-radius:calc(var(--ph)*.075);background:var(--ink);padding:calc(var(--ph)*.015);box-shadow:0 40px 70px -20px #33275f55;z-index:5}
+.screen{position:relative;height:100%;border-radius:calc(var(--ph)*.062);overflow:hidden;background:var(--lilac)}
+.reel{position:absolute;inset:0}.reel p{z-index:3}.reel .art{height:100%}
+.screen::after{content:'';position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(#0006,#0000 18%,#0000 76%,#0008);opacity:var(--scrim,1)}.reel p{z-index:3;position:absolute;left:16px;right:50px;bottom:20px;font-size:14px;line-height:1.35;font-weight:600;color:#fff;text-shadow:0 1px 8px #0009}
+.ui{position:absolute;z-index:3;inset:14px 14px auto;color:#fff;font-size:13px;font-weight:700}
+.bars{display:flex;gap:4px;margin-bottom:10px}.bars i{flex:1;height:3px;border-radius:3px;background:#fff7;overflow:hidden}.bars b{display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:0 0}
+.ui span{text-shadow:0 1px 6px #0007}
+.heart{position:absolute;z-index:3;right:12px;bottom:20px;width:44px;height:44px;border:0;background:none;cursor:pointer;padding:8px}
+.heart svg{width:100%;fill:#fff3;stroke:#fff;stroke-width:2;transition:transform .25s cubic-bezier(.3,2.4,.5,1)}.heart[aria-pressed=true] svg{fill:#ff2d6f;stroke:#ff2d6f;transform:scale(1.25)}
+.about{position:absolute;left:clamp(20px,7vw,120px);top:50%;transform:translateY(-50%);width:min(560px,44vw);visibility:hidden}
+.about h2{font-size:clamp(40px,6.4vw,104px);--wd:88;line-height:.88;margin-bottom:26px}.about p{font-size:clamp(16px,1.35vw,20px);max-width:34em}.about p+p{margin-top:.8em}
+.cat{position:absolute;left:0;top:50%;font-size:33vw;white-space:nowrap;will-change:transform;margin-top:-.42em;visibility:hidden;--wd:120}
+.note{position:absolute;z-index:6;bottom:13svh;left:clamp(16px,5vw,80px);width:min(270px,24vw);font-weight:600;font-size:18px;line-height:1.35;visibility:hidden}
+
+.craft{background:var(--lilac);padding:14svh clamp(20px,6vw,110px) 16svh}.craft .say{max-width:9em}.craft .w,.words .w{opacity:.2}
+.craft dl{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:10svh}.craft dt{font:400 clamp(25px,2.2vw,34px)/1.1 Gloock,serif;margin-bottom:10px}.craft dd{margin:0;max-width:24em}
+.serv{background:var(--mint);padding:12svh clamp(16px,3vw,40px) 14svh}
+.hand{position:absolute;z-index:7;inset:0;display:grid;place-content:center;text-align:center;visibility:hidden;padding:0 5vw}.hand span,.say{font:400 clamp(40px,7vw,120px)/1 Gloock,Didot,serif;letter-spacing:-.02em;text-wrap:balance}.hand span{max-width:12em}
+.serv .say{margin-bottom:9svh;max-width:9em}
+.row{border-top:3px solid var(--ink);padding:26px 0 40px;display:grid;grid-template-columns:1fr minmax(0,370px);gap:30px;align-items:center}
+.row h3{font-size:clamp(54px,11vw,180px);--wd:50;white-space:nowrap}.row p{font-size:20px;line-height:1.35;font-weight:700}.row ul{padding:0 0 0 1.1em;margin:12px 0 16px}.row a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px}
+#story{position:relative;height:100svh;min-height:540px;overflow:hidden;background:var(--sky)}
+.track{position:absolute;left:0;top:0;height:100%;width:600vw;display:flex;flex-direction:row-reverse}
+.pan{width:100vw;height:100%;padding:11svh clamp(20px,8vw,150px) 16svh;display:grid;grid-template-columns:1fr auto;gap:6vw;align-items:center}
+.pan h3{font:400 clamp(46px,8.4vw,150px)/.95 Gloock,serif;letter-spacing:-.02em;margin-bottom:24px}.pan p{font-size:clamp(17px,1.6vw,23px);line-height:1.45;max-width:27em}
+.snap{height:min(62svh,560px);aspect-ratio:4/5;border:12px solid #fff;border-radius:6px;box-shadow:0 30px 50px -24px #33275f88;overflow:hidden;position:relative;background:#fff}.snap .art{height:100%}.snap img{width:100%;height:100%;object-fit:cover;display:block}
+.snap small{position:absolute;left:12px;bottom:12px;background:#fff;padding:5px 10px;border-radius:4px;font-size:13px;font-weight:700}
+.cam{border:0;border-radius:34px;box-shadow:0 0 0 16px var(--ink),0 40px 60px -10px #33275f99}.cam::before{content:'';position:absolute;inset:20px;z-index:2;background:linear-gradient(#fff,#fff) 0 0/34px 4px,linear-gradient(#fff,#fff) 0 0/4px 34px,linear-gradient(#fff,#fff) 100% 0/34px 4px,linear-gradient(#fff,#fff) 100% 0/4px 34px,linear-gradient(#fff,#fff) 0 100%/34px 4px,linear-gradient(#fff,#fff) 0 100%/4px 34px,linear-gradient(#fff,#fff) 100% 100%/34px 4px,linear-gradient(#fff,#fff) 100% 100%/4px 34px;background-repeat:no-repeat}
+.cam small{left:34px;bottom:34px}.cam em{position:absolute;z-index:3;left:38px;top:36px;font-style:normal;font-weight:700;font-size:15px;color:var(--ink)}.cam em::before{content:'';display:inline-block;width:11px;height:11px;border-radius:50%;background:#e8415a;margin-right:7px}
+.tape{position:absolute;left:clamp(20px,8vw,150px);right:clamp(20px,8vw,150px);bottom:6svh;display:flex;align-items:center;gap:20px;font-weight:700}.tape span{display:flex;gap:9px;align-items:center}.tape svg{width:22px;fill:var(--ink)}.tape b{min-width:7.5em;text-align:right}
+.bar{flex:1;height:4px;border-radius:4px;background:#33275f2e}.bar i{display:block;height:100%;background:var(--ink);border-radius:4px;transform-origin:0 0}
+.nums{background:var(--sky);padding:15svh clamp(20px,6vw,110px);display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:4vw;align-items:end;overflow:hidden}.nums b{display:block;font-size:13vw;--wd:50;white-space:nowrap}.nums div+div b{font-size:8.5vw}.nums p{margin-top:22px;font-size:clamp(18px,1.6vw,24px);font-weight:600}
+.brands{background:var(--butter);padding:13svh 0;overflow:hidden}
+.brands p{padding:0 clamp(20px,6vw,110px) 34px;font-weight:700;font-size:20px}.mq{display:flex;width:max-content;white-space:nowrap}.mq span{font-size:clamp(50px,8vw,130px);--wd:100;padding-right:.5em;line-height:1.15}
+.mq+.mq span{--wd:60;font-weight:500}
+.words{background:var(--peach);padding:24svh clamp(20px,6vw,110px)}.words .say{max-width:13em}
+.bye{position:relative;background:var(--pink);min-height:100svh;overflow:hidden;display:flex;flex-direction:column;padding:15svh clamp(16px,3vw,40px) 90px}
+.bye h2{font-size:22vw;white-space:nowrap;--wd:50}
+.bye .me{position:absolute;right:7vw;bottom:0;height:66svh;aspect-ratio:4/5;object-fit:cover;border-radius:50vw 50vw 0 0;border:10px solid #fff;border-bottom:0}
+.bye .box{position:relative;margin-top:auto;max-width:430px}.bye .box p{font-size:20px;line-height:1.35;font-weight:600;margin-bottom:20px}
+.bye ul{list-style:none;padding:0;margin-top:20px;font-weight:600;font-size:17px;line-height:1.9}.btn{display:inline-block;background:var(--ink);color:#fff;padding:20px 30px;border-radius:99px;font-weight:700;font-size:19px;text-decoration:none;transition:background .2s}.btn:hover{background:#6a56b8}
+@media(max-width:760px){
+:root{--ph:min(52svh,480px)}
+.n1{font-size:37vw;--wd:64;letter-spacing:0;top:9svh}.n2{font-size:25vw;--wd:80;right:auto;left:20px;bottom:auto;top:calc(9svh + 34vw)}
+.girl{height:min(54svh,118vw);bottom:92px;left:54%}.lines{left:0;right:0;bottom:0;width:auto;min-height:92px;padding:16px 20px 20px;background:var(--pink)}.i1{font-size:17px}.i2{margin-top:4px;font-size:15px}
+.about{left:20px;right:20px;width:auto;top:10svh;transform:none}.about h2{font-size:13vw;margin-bottom:14px}.about p{font-size:15px;line-height:1.4}
+.cat{font-size:62vw;--wd:80}.note{left:20px;right:20px;width:auto;bottom:calc(64px + 1svh);text-align:center;font-size:16px}
+.row{grid-template-columns:1fr;gap:18px}.nums{grid-template-columns:1fr 1fr;gap:44px 20px}.nums div:first-child{grid-column:1/-1}.nums b{font-size:40vw}.nums div+div b{font-size:22vw}.nums p{margin-top:14px}.row h3{font-size:17vw}.craft dl{grid-template-columns:1fr;gap:26px}.top{font-size:15px}.top div{gap:13px}.pan{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;gap:24px;padding:9svh 24px 13svh}.snap{order:-1;height:40svh;justify-self:start;border-width:9px}.cam{border:0;margin:12px 0 10px 12px}.pan h3{font-size:13vw;margin-bottom:12px}.pan p{font-size:16px;line-height:1.4}.tape b{min-width:6em}.bye h2{font-size:36vw}.bye .me{position:relative;flex:none;height:auto;width:min(58vw,250px);right:auto;bottom:auto;margin:26px 0 6px auto;border-radius:50vw 50vw 24px 24px;border-bottom:10px solid #fff}.bye .box{max-width:none;margin:auto -20px 0;padding:22px 20px 10px;background:var(--pink)}
+}
+@media(max-width:380px){.top{font-size:13px;padding-inline:14px}.top div{gap:11px}.snap small{font-size:11px}.cam small{left:28px}}
+.top a{white-space:nowrap}
+.still #stage{height:auto;padding:100px 20px 60px}.still #stage>*{position:relative;inset:auto;margin:0;transform:none;visibility:visible}.still .phone{margin:30px auto}.still .cat{display:none}.still .note{width:auto;margin-top:12px}.still #stage>.cover{height:100svh;margin:-100px -20px 40px}.still #story{height:auto}.still .track{position:static;width:auto;display:block}.still .pan{width:auto;height:auto;padding-block:50px}.still .tape{display:none}.still .words .w{opacity:1}.still .hand,.still .ui,.still .heart,.still .note,.still .screen::after,.still .reel:last-child{display:none}.still .about{padding:0;margin:50px 0 10px}.still .phone,.still .screen{width:auto;height:auto;aspect-ratio:auto;background:none;box-shadow:none;padding:0;border-radius:0;overflow:visible}.still #reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}.still .reel{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden}.still .nums b,.still .row h3,.still .bye h2{--wd:100}
+</style>
+</head>
+<body>
+<header class="top"><a href="#stage">Navya Dang</a><div><a href="#work">Work</a><a href="#services">Services</a><a href="#story">My story</a><a href="#contact">Contact</a></div></header>
+<main>
+<section id="stage">
+  <div class="cover"><div class="scene">
+    <h1 aria-label="Navya Dang"><span class="big n1" aria-hidden="true">Navya</span></h1>
+    <div class="girl"><img src="content/navya-cutout.webp" alt="Navya winking and taking a mirror selfie"></div>
+    <span class="big n2" aria-hidden="true">Dang</span>
+    <div class="lines"><p class="i1">Content creator, scriptwriter and psychology graduate.</p><p class="i2">Keep scrolling, into the lens.</p></div>
+  </div></div>
+  <div class="about"><h2 class="big">Hi, I’m Navya</h2><p>I never picked a niche, because the niche is me. I want people to know me first. That’s when a recommendation means something.</p><p>Skincare, a trip to Kasol, a payments card: I find where it fits into real life and tell that story. I’ve done it for 30+ brands, including Closeup, Zouk, Blinkit and BellaVita.</p><p>I also have a psychology degree, and I’m on my way to becoming a therapist.</p></div>
+  <div id="cats"></div>
+  <p class="hand"><span>I studied psychology. I know what makes people stop scrolling.</span></p>
+  <div class="phone"><div class="screen"><div id="reels"></div>
+    <div class="ui"><div class="bars" id="bars"></div><span>@dangnavya</span></div>
+    <button class="heart" aria-label="Like" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.5S3.5 15.6 3.5 9.3A4.6 4.6 0 0 1 12 6.8a4.6 4.6 0 0 1 8.500 2.500C20.500 15.600 12 20.500 12 20.500Z"/></svg></button>
+  </div></div>
+</section>
+<section class="craft"><h2 class="say">I write it, shoot it and star in it.</h2>
+  <dl><div><dt>Scripting</dt><dd>Skits, hooks and storytimes built around your product, not pasted on top of it.</dd></div><div><dt>Shooting</dt><dd>Planned and filmed by me, from the first shot to the last.</dd></div><div><dt>On camera</dt><dd>Acting, talking or lip-syncing, I’m at home in front of a lens.</dd></div><div><dt>Psychology</dt><dd>A degree in how people think, put to work on how they scroll.</dd></div></dl></section>
+<section class="nums" aria-label="Reel views"><div><b class="big">15M</b><p>views on my biggest reel</p></div><div><b class="big">7M</b><p>views on the next one</p></div><div><b class="big">10+</b><p>reels past 1 million views</p></div></section>
+<section class="brands" aria-label="Brands I’ve worked with"><p>30+ brands so far, from toothpaste to trampolines</p><div class="mq big" data-dir="-1"></div><div class="mq big" data-dir="1"></div></section>
+<section class="serv" id="services"><h2 class="say">What can I make for you?</h2><div id="rows"></div></section>
+<section id="story"><div class="track"></div>
+  <div class="tape"><span><svg viewBox="0 0 24 14" aria-hidden="true"><path d="M12 0V14L1 7ZM23 0V14L12 7Z"/></svg>Rewinding</span><div class="bar"><i></i></div><b id="now">Now</b></div></section>
+<section class="words"><blockquote class="say">She would have done this for fun. I still make every video like she’s watching.</blockquote></section>
+<section class="bye" id="contact"><h2 class="big">Say hi</h2><img class="me" src="content/navya-contact.jpg" alt="Navya smiling, holding a bouquet of flowers">
+  <div class="box"><p>Tell me what you’re planning and I’ll send you my rate card.</p><a class="btn" id="rate" href="mailto:workwithnavya@gmail.com?subject=Rate%20card%20request">Ask for my rate card</a>
+  <ul><li><a href="mailto:workwithnavya@gmail.com">workwithnavya@gmail.com</a></li><li><a href="https://www.instagram.com/dangnavya/" target="_blank" rel="noopener">@dangnavya on Instagram</a></li></ul></div></section>
+</main>
+<script>
+/* Edit your reels here */
+const REELS = [
+  { art: 'shades', word: 'Lifestyle', caption: '', note: 'Mini vlogs from Manali, Skyjumper and a rage room.', bg: '#ffd8c4', c: ['#ffc2a6', '#a99bf0', '#fff1bd'] },
+  { art: 'flower', word: 'Growth', caption: '', note: 'Thirty days out of my comfort zone.', bg: '#cdf1df', c: ['#a6e0c4', '#ff9fc3', '#ecfbf3'] },
+  { art: 'bag', word: 'Fashion', caption: '', note: 'Zouk bags, Estalio jewellery and everyday specs.', bg: '#fff1bd', c: ['#ffe494', '#a99bf0', '#fff8dc'] },
+  { art: 'lipstick', word: 'Beauty', caption: '', note: 'Skincare and hair colour, from Moody to Fixderma.', bg: '#ffd1e3', c: ['#ffe3ee', '#ef6f93', '#ffb3cf'] },
+  { art: 'plate', word: 'Food', caption: '', note: 'Overnight oats, pad thai noodles and breakfast struggles.', bg: '#cfe2ff', c: ['#ffffff', '#f5866f', '#a9c8ff'] }
+];
+/* One list per moving row */
+const BRANDS = [
+  ['Closeup', 'Zouk', 'Blinkit', 'BellaVita', 'Lava', 'Red Rock Deli', 'Fixderma', 'So Delhi', 'Lil Flea', 'Estalio', 'Skyjumper', 'Horn OK Please', 'Moody', 'Travelmate Club', 'Bevzilla', 'Darlingg', 'Cunnin'],
+  ['Godfather', 'Healthfab', 'Bistro', 'Cheffin', 'Miheso', 'Appilorra', 'Fyp', 'Kelvan Beauty', 'Birds of Paradise', 'Lovelang', 'Knight Horse', 'Runnexis Club', 'Diya Unisex Salon', 'Delhi Rage Room', 'Flurth', 'Shapemour', 'ANS']
+];
+/* The three kinds of client. Add #collabs, #ugc or #freelance to the end of the site link and
+   that row moves to the top, with a matching first line and email subject. */
+const FOR = {
+  collabs: { word: 'Collabs', p: 'For brands that want my face, my voice and my audience.', li: ['Reels, mini vlogs and stories', 'Collab posts or on my page only', 'Ad rights and boosting, agreed up front'], ask: 'Ask about a collab', intro: 'Content creator, scriptwriter and psychology graduate.' },
+  ugc: { word: 'UGC', p: 'For brands that need ads that feel like a person made them.', li: ['Scripted, filmed and performed by me', 'Demos, skits, storytimes and lip-syncs', 'Delivered to you, to post and run'], ask: 'Ask about UGC', intro: 'UGC creator who writes, shoots and performs your ads.' },
+  freelance: { word: 'Socials', p: 'For companies and cafés that need someone to run their page.', li: ['Content ideas and scripts', 'Shooting and posting', 'Instagram and YouTube channels built from zero'], ask: 'Ask about your page', intro: 'I script, shoot and grow social pages for businesses.' }
+};
+/* My story, newest first */
+const STORY = [
+  { t: 'Now', tag: 'Now', p: '30+ brands in travel, food, beauty, fashion and tech, and one reel with 15 million views. Also a 30-day challenge to get out of my comfort zone, because I still like being a beginner.', img: 'content/navya-hero.jpg', bg: '#cfe2ff' },
+  { t: 'Behind the scenes', tag: 'Freelance', p: 'Before my own page came other people’s. I wrote their scripts and posted their videos, and learned what works when it isn’t about you.', art: ['script', '#dcd0ff', '#ff9fc3', '#fff1bd'], bg: '#dcd0ff' },
+  { t: 'College', tag: 'College', p: 'A psychology degree by day. Social media head for my college societies the rest of the time.', art: ['degree', '#cdf1df', '#ef6f93', '#ffd98a'], bg: '#cdf1df' },
+  { t: 'From zero', tag: 'The Study Anchor', p: 'Four years with The Study Anchor. I built Law The Study Anchor from scratch on Instagram and YouTube, and those channels brought in leads and students.', art: ['channel', '#fff1bd', '#ef6f93', '#a99bf0'], bg: '#fff1bd' },
+  { t: 'Seventeen', tag: '17', p: 'Barely 17 or 18, and already working in social media.', art: ['tripod', '#ffd1e3', '#a99bf0', '#fff'], bg: '#ffd1e3' },
+  { t: 'Age four', tag: 'Age 4', p: 'Long before reels, there was a little girl at home with a camera, telling her dad to film her. I still have the vlogs.', art: ['kid', '#ffe9a3', '#ff9fc3', '#ffc2a6'], cam: 1, bg: '#ffd8c4' }
+];
+const ink = '#33275f', $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+$('#reels').innerHTML = `<div class="reel"><img src="content/navya-hero.jpg" alt="Navya holding flowers on a sunny street"></div>` +
+  REELS.map(r => `<div class="reel"><div class="art" data-art="${r.art}" style="--a:${r.c[0]};--b:${r.c[1]};--c:${r.c[2]};--d:${ink}"></div>${r.caption ? `<p>${r.caption}</p>` : ''}</div>`).join('') + '<div class="reel" style="background:var(--lilac)"></div>';
+$('#bars').innerHTML = REELS.map(() => '<i><b></b></i>').join('');
+$('#cats').innerHTML = REELS.map(r => `<div class="cat big" aria-hidden="true">${r.word}</div><p class="note">${r.note}</p>`).join('');
+$$('.mq').forEach((m, i) => m.innerHTML = [...BRANDS[i], ...BRANDS[i]].map(b => `<span>${b}</span>`).join(''));
+const who = FOR[location.hash.slice(1)] ? location.hash.slice(1) : 'collabs', mail = s => `mailto:workwithnavya@gmail.com?subject=${encodeURIComponent(s)}`;
+$('.i1').textContent = FOR[who].intro;
+$('#rows').innerHTML = Object.keys(FOR).sort((a, b) => (b === who) - (a === who)).map(k => FOR[k]).map(f => `<div class="row"><h3 class="big">${f.word}</h3><div><p>${f.p}</p><ul>${f.li.map(l => `<li>${l}</li>`).join('')}</ul><a href="${mail(f.ask.replace('Ask about', 'Enquiry:'))}">${f.ask}</a></div></div>`).join('');
+$('.track').innerHTML = STORY.map(s => `<article class="pan"><div><h3>${s.t}</h3><p>${s.p}</p></div><div class="snap${s.cam ? ' cam' : ''}">${s.cam ? '<em>Rec</em>' : ''}${s.img ? `<img src="${s.img}" alt="Navya today">` : `<div class="art" data-art="${s.art[0]}" style="--a:${s.art[1]};--b:${s.art[2]};--c:${s.art[3]};--d:${ink}"></div>`}</div></article>`).join('');
+$('.heart').onclick = e => { const b = e.currentTarget; b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); };
+</script>
+<script src="assets/gsap.min.js"></script><script src="assets/ScrollTrigger.min.js"></script><script src="assets/lenis.min.js"></script>
+<script src="assets/art.js"></script><script src="assets/common.js"></script>
+<script>
+if (!STILL) {
+  const mob = innerWidth <= 760, reels = gsap.utils.toArray('.reel'), bars = $$('.bars b'), cats = $$('.cat'), notes = $$('.note');
+  gsap.set(reels, { yPercent: i => i ? 100 : 0 }); gsap.set('.bars', { opacity: 0 });
+  gsap.from('.girl', { yPercent: 35, duration: 1.4, ease: 'power3.out' });
+  gsap.from('.n1', { '--wd': 50, scaleY: mob ? .2 : 1, transformOrigin: '50% 100%', duration: 1.3, ease: 'power3.out', delay: .1 });
+  gsap.from('.n2,.lines', { autoAlpha: 0, duration: .8, delay: .7, immediateRender: true });
+
+  /* zoom into the phone's camera: the scene grows around the lens while a hole opens in it, showing the page behind */
+  const z = { k: 1, r: 1 };
+  const lens = () => { const g = $('.girl'), w = g.offsetWidth, h = g.offsetHeight, left = g.offsetLeft - w / 2; return { x: left + w * .776, y: g.offsetTop + h * .263, r: w * .021 }; };
+  const full = () => { const l = lens(); return Math.hypot(Math.max(l.x, innerWidth - l.x), Math.max(l.y, innerHeight - l.y)) / l.r * 1.05; };
+  const look = () => { const l = lens(), R = l.r * z.r * Math.min(1, (z.k - 1) * 2), W = innerWidth, H = $('#stage').offsetHeight, c = $('.cover');
+    $('.scene').style.transformOrigin = `${l.x}px ${l.y}px`; $('.scene').style.transform = z.k > 1 ? `scale(${z.k})` : '';
+    c.style.clipPath = R > .5 ? `path(evenodd, "M0 0H${W}V${H}H0ZM${l.x - R} ${l.y}a${R} ${R} 0 1 0 ${2 * R} 0a${R} ${R} 0 1 0 ${-2 * R} 0Z")` : 'none';
+    c.style.visibility = z.r >= full() * .995 ? 'hidden' : 'visible'; };
+
+  const tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '#stage', pin: true, scrub: .6, start: 'top top', end: () => '+=' + innerHeight * 9, invalidateOnRefresh: true, onRefresh: () => look() } });
+  gsap.set('#stage', { backgroundColor: '#fff1bd' }); gsap.set('.about', { autoAlpha: 1 });
+  const side = { x: () => mob ? 0 : innerWidth * .24, y: () => { if (!mob) return 0; const a = $('.about'), p = $('.phone'); return Math.max(innerHeight * .17, a.offsetTop + a.offsetHeight + 22 - (innerHeight / 2 - p.offsetHeight * .45)); }, scale: mob ? .9 : 1, rotation: mob ? 0 : 7 };
+  tl.set('.phone', side, 0)
+    .to('.n2,.lines', { autoAlpha: 0, duration: .45 }, .1).to('.n1', { autoAlpha: 0, duration: .6 }, .5)
+    .to(z, { k: 34, duration: 1.8, ease: 'expo.in', onUpdate: look }, 0)
+    .to(z, { r: full, duration: 1.8, ease: 'expo.in', onUpdate: look }, 0)
+    .to('.about', { autoAlpha: 0, x: -80, duration: .4 }, 2.6)
+    .to('.phone', { x: 0, y: () => mob ? -innerHeight * .03 : 0, scale: 1, rotation: 0, duration: .8, ease: 'power1.inOut' }, 2.6)
+    .to('.bars', { opacity: 1, duration: .2 }, 3);
+  REELS.forEach((r, i) => {
+    const t = 3 + i * 1.25;
+    if (!i) tl.addLabel('work', t + .75);
+    tl.to(reels[i], { yPercent: -100, duration: .45, ease: 'power2.inOut' }, t).to(reels[i + 1], { yPercent: 0, duration: .45, ease: 'power2.inOut' }, t)
+      .to('#stage', { backgroundColor: r.bg, duration: .45 }, t)
+      .set(cats[i], { autoAlpha: 1 }, t).fromTo(cats[i], { x: () => innerWidth }, { x: () => -cats[i].offsetWidth, duration: 1.75 }, t).set(cats[i], { autoAlpha: 0 }, t + 1.75)
+      .fromTo(notes[i], { autoAlpha: 0 }, { autoAlpha: 1, duration: .2 }, t + .35).to(notes[i], { autoAlpha: 0, duration: .15 }, t + 1.15)
+      .to(bars[i], { scaleX: 1, duration: 1.05 }, t + .2);
+  });
+  const e = 3 + REELS.length * 1.25;
+  tl.to(reels[5], { yPercent: -100, duration: .45, ease: 'power2.inOut' }, e).to(reels[6], { yPercent: 0, duration: .45, ease: 'power2.inOut' }, e)
+    .to('.ui,.heart', { autoAlpha: 0, duration: .2 }, e + .1).to('.screen', { '--scrim': 0, duration: .2 }, e + .1)
+    .to('.phone', { scale: () => Math.max(innerWidth / $('.screen').offsetWidth, innerHeight / $('.screen').offsetHeight) * 1.25, y: 0, duration: 1, ease: 'power2.in' }, e + .35)
+    .fromTo('.hand', { autoAlpha: 0, scale: .7 }, { autoAlpha: 1, scale: 1, duration: .5, ease: 'power2.out' }, e + 1.2).to({}, { duration: .5 });
+
+  $('a[href="#work"]').onclick = ev => { ev.preventDefault(); const s = tl.scrollTrigger; goTo(s.start + (s.end - s.start) * tl.labels.work / tl.duration()); };
+
+  const fill = q => gsap.to(words($(q)), { opacity: 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: q, start: 'top 80%', end: 'bottom 45%', scrub: true } });
+  fill('.craft .say');
+  const room = mob ? 110 : 150;
+  $$('.row').forEach(r => gsap.timeline({ scrollTrigger: { trigger: r, start: 'top 95%', end: 'bottom 12%', scrub: .4 } })
+    .fromTo(r.querySelector('h3'), { '--wd': 50 }, { '--wd': r.textContent.startsWith('UGC') ? room : Math.min(room, mob ? 92 : 96), ease: 'sine.out' }).to(r.querySelector('h3'), { '--wd': 50, ease: 'sine.in' }));
+
+  $$('.nums b').forEach((b, i) => gsap.fromTo(b, { '--wd': 50 }, { '--wd': i ? 100 : (mob ? 98 : 125), ease: 'none', scrollTrigger: { trigger: '.nums', start: 'top 90%', end: 'center 50%', scrub: .4 } }));
+
+  /* brand rows drift, and speed up with your scroll */
+  $$('.mq').forEach(m => { let x = 0; const d = +m.dataset.dir; gsap.ticker.add(() => { const h = m.scrollWidth / 2; x += d * (1.2 + Math.abs(lenis.velocity) * .35); x = gsap.utils.wrap(-h, 0, x); gsap.set(m, { x, skewX: gsap.utils.clamp(-12, 12, -lenis.velocity * .25) }); }); });
+  /* the rewind: panels travel backwards, newest to oldest */
+  const N = STORY.length, st = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '#story', pin: true, scrub: .6, start: 'top top', end: () => '+=' + innerHeight * 6.5, invalidateOnRefresh: true }, onUpdate: () => { $('#now').textContent = STORY[gsap.utils.clamp(0, N - 1, Math.round(N - 1 + gsap.getProperty('.track', 'x') / innerWidth))].tag; } });
+  const snaps = $$('.snap'), caps = $$('.pan>div:first-child');
+  STORY.forEach((s, i) => {
+    if (!i) { st.set('.track', { x: () => -innerWidth * (N - 1) }, 0); return; }
+    const t = .45 + (i - 1) * 1.15;
+    st.to('.track', { x: () => -innerWidth * (N - 1 - i), duration: .75, ease: 'power2.inOut' }, t)
+      .to('#story', { backgroundColor: s.bg, duration: .6 }, t + .05)
+      .to('.bar i', { scaleX: 1 - i / (N - 1), duration: .75, ease: 'power2.inOut' }, t)
+      .fromTo(snaps[i], { rotation: -16, scale: .8 }, { rotation: s.cam ? 0 : i % 2 ? 3 : -3, scale: 1, duration: .8, ease: 'power2.out' }, t + .1)
+      .fromTo(caps[i], { x: -innerWidth * .15 }, { x: 0, duration: .8, ease: 'power2.out' }, t + .1);
+  });
+  st.to({}, { duration: .9 });
+  fill('.words .say');
+  gsap.fromTo('.bye h2', { '--wd': 50 }, { '--wd': mob ? 72 : 122, ease: 'none', scrollTrigger: { trigger: '.bye', start: 'top 80%', end: 'bottom bottom', scrub: .4 } });
+  gsap.from('.bye .me', { yPercent: 70, rotation: 10, ease: 'none', scrollTrigger: { trigger: '.bye', start: 'top 70%', end: 'bottom bottom', scrub: .6 } });
+}
+</script>
+</body></html>

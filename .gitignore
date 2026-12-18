@@ -1,0 +1,8 @@
+# Not part of the live site
+preview-*.html
+previews.html
+*.xlsx
+assets/Draggable.min.js
+assets/fonts/chango.woff2
+assets/fonts/instrument.woff2
+assets/fonts/rethink-*.woff2
